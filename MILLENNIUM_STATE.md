@@ -157,7 +157,7 @@ state belongs only to the Millennium Prize lane; the main lane owns `STATE.md`.
   abstract spectral-edge transfer criterion. This criterion is not verified
   for a Yang--Mills cutoff family, and strong-resolvent convergence alone is
   insufficient. These are not new Cycle 46 or Clay results.
-- **cycle:** 48
+- **cycle:** 49
 - **announcements:** none
 
 ## immutable target list
@@ -989,3 +989,12 @@ waiting process.
   singleton sign; adaptive weighted stopping is formally weaker but already
   RH-sufficient. RH diagonalization or the RH-conditional coefficient route
   cannot be used to prove RH without circularity. No sign theorem is claimed.
+
+- 2026-11-28: Cycle 49 independently audited the canonical-prefix tail-norm
+  route. For p=||B||^2, d=||B+H||^2/p, and ||H||<=K||B||, the sharp
+  feasible retained fraction is max(d+1-K^2,0)^2/4. A rational two-dimensional
+  example has target-scale total energy but zero prefix retention when K>1;
+  K=1 plus d>=delta does force delta^2/4 retention. Exact rational checks pass.
+  This is abstract geometry only, not a physical counterexample or arithmetic
+  advance. Next: estimate the actual signed prefix/tail correlation; a generic
+  O(||B||) tail bound does not suffice. Physical checkpoint unchanged.
